@@ -1,12 +1,12 @@
 # CPE 舊制最後一場｜32 題聯集衝刺清單
 
 ## 階段 I（秒殺送分）
-- [ ] **1.** UVA 10038 - Jolly Jumpers *(預測題 / 差值需涵蓋 1 ~ n-1 且不重複)*
+- [x] **1.** UVA 10038 - Jolly Jumpers *(預測題 / 差值需涵蓋 1 ~ n-1 且不重複)*
 - [ ] **2.** UVA 10055 - Hashmat the Brave Warrior *(開 long long 取絕對值)*
-- [ ] **3.** UVA 10071 - Back to High School Physics *(直接輸出 2 * v * t)*
-- [ ] **4.** UVA 10783 - Odd Sum *(區間 [a, b] 內的奇數加總)*
-- [ ] **5.** UVA 10812 - Beat the Spread! *(s < d 或 s+d 為奇數則無解)*
-- [ ] **6.** UVA 11150 - Cola *(空瓶換可樂，結論為 floor(1.5 * N))*
+- [x] **3.** UVA 10071 - Back to High School Physics *(直接輸出 2 * v * t)*
+- [x] **4.** UVA 10783 - Odd Sum *(區間 [a, b] 內的奇數加總)*
+- [x] **5.** UVA 10812 - Beat the Spread! *(s < d 或 s+d 為奇數則無解)*
+- [x] **6.** UVA 11150 - Cola *(空瓶換可樂，結論為 floor(1.5 * N))*
 - [ ] **7.** UVA 11364 - Parking *(答案固定為 2 * (max - min))*
 - [ ] **8.** UVA 11417 - GCD *(雙重迴圈計算最大公因數加總)*
 - [ ] **9.** UVA 10170 - The Hotel with Infinite Rooms *(開 long long 迴圈累加至 >= D)*
@@ -18,7 +18,7 @@
 - [ ] **13.** UVA 10420 - List of Conquests *(只取每行第一個國家名統計)*
 - [ ] **14.** UVA 10057 - A mid-summer night's dream. *(排序與中位數)*
 - [ ] **15.** UVA 10062 - Tell me the frequencies! *(頻率由小到大，相同則 ASCII 由大到小)*
-- [ ] **16.** UVA 490 - Rotating Sentences *(字串順時針旋轉，短行需補空白)*
+- [x] **16.** UVA 490 - Rotating Sentences *(字串順時針旋轉，短行需補空白)*
 
 ## 階段 III（進位數論）
 - [ ] **17.** UVA 10929 - You can say 11 *(奇偶數位和之差為 11 的倍數)*
