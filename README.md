@@ -2,13 +2,13 @@
 
 ## 階段 I（秒殺送分）
 - [x] **1.** UVA 10038 - Jolly Jumpers *(預測題 / 差值需涵蓋 1 ~ n-1 且不重複)*
-- [ ] **2.** UVA 10055 - Hashmat the Brave Warrior *(開 long long 取絕對值)*
+- [x] **2.** UVA 10055 - Hashmat the Brave Warrior *(開 long long 取絕對值)*
 - [x] **3.** UVA 10071 - Back to High School Physics *(直接輸出 2 * v * t)*
 - [x] **4.** UVA 10783 - Odd Sum *(區間 [a, b] 內的奇數加總)*
 - [x] **5.** UVA 10812 - Beat the Spread! *(s < d 或 s+d 為奇數則無解)*
 - [x] **6.** UVA 11150 - Cola *(空瓶換可樂，結論為 floor(1.5 * N))*
-- [ ] **7.** UVA 11364 - Parking *(答案固定為 2 * (max - min))*
-- [ ] **8.** UVA 11417 - GCD *(雙重迴圈計算最大公因數加總)*
+- [x] **7.** UVA 11364 - Parking *(答案固定為 2 * (max - min))*
+- [x] **8.** UVA 11417 - GCD *(雙重迴圈計算最大公因數加總)*
 - [ ] **9.** UVA 10170 - The Hotel with Infinite Rooms *(開 long long 迴圈累加至 >= D)*
 
 ## 階段 II（字串排序）
